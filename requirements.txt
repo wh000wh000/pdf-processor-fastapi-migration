@@ -1,0 +1,16 @@
+# PDF 处理器依赖 - FastAPI Migration Version (优化版)
+
+# PDF 转图片（需要系统安装 poppler-utils）
+pdf2image==1.17.0
+
+# 图片处理
+Pillow>=10.3.0
+
+# PDF 文本提取（PyMuPDF，性能优化版本）
+PyMuPDF==1.26.6
+
+# 配置管理
+pydantic-settings>=2.0.0
+
+# AI 客户端（Claude Vision API）
+anthropic>=0.39.0
